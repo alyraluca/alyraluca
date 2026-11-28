@@ -17,7 +17,22 @@ Building applications and exploring how to break (and defend) them.
 
 ---
 
+### 🎯 Currently
+
+Cybersecurity specialist (Master's in Cybersecurity) focused on **SOC / Blue Team** work. Building hands-on detection skills on top of my theory and development background:
+
+- 🔎 **KQL and detection engineering:** detections, hunts and Sigma rules written and tested in KQL and SPL
+- 🛡️ **Home lab:** Windows and Sysmon telemetry, Wazuh (SIEM/EDR) and Splunk Free
+- 📧 **Phishing and malware triage:** email authentication (SPF, DKIM, DMARC), sandboxes and static analysis in isolated VMs
+- ⚙️ **Automation:** Python alert enrichment (VirusTotal, AbuseIPDB) and SOAR playbooks with Shuffle
+
+---
+
 ### 🚀 Featured projects
+
+**🔍 [KQL SOC Labs](https://github.com/alyraluca/kql-soc-labs)**
+Personal labs for detection and threat hunting with KQL, Splunk and Wazuh: documented detections mapped to MITRE ATT&CK, hunts and Sigma rules. Built on a free lab, with no paid services.
+`KQL` `SPL` `Wazuh` `MITRE ATT&CK` `Sigma`
 
 **🛒 [PriceOn](https://github.com/alyraluca/priceOnApp)**
 Final Degree Project (DAM) — Android app to compare product prices across supermarkets, with barcode scanning, price-history charts, favorites, and a role-based system (guest/user/moderator/admin). Backend on Firebase (Auth + Firestore). Open source, MIT licensed.
@@ -53,7 +68,7 @@ A portfolio of coursework spanning object-oriented programming, concurrency, and
 
 **Cybersecurity**
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
+![KQL](https://img.shields.io/badge/KQL-0078D4?style=flat&logo=microsoftazure&logoColor=white) ![Splunk](https://img.shields.io/badge/Splunk-000000?style=flat&logo=splunk&logoColor=white) ![Wazuh](https://img.shields.io/badge/Wazuh-0E6AA3?style=flat&logoColor=white) ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kalilinux&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white) ![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat&logo=metasploit&logoColor=white) ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat&logo=burpsuite&logoColor=white)
 
 **Tools**
 
@@ -62,7 +77,6 @@ A portfolio of coursework spanning object-oriented programming, concurrency, and
 ---
 
 ### 📫 Get in touch
-
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:savu.alexandra.dev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexandra-savu-1963402b7/)
