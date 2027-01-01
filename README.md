@@ -72,5 +72,4 @@ Coursework spanning object-oriented programming, concurrency, and desktop develo
 ---
 
 ### 📫 Get in touch
-
-[GitHub](https://github.com/alyraluca) · [LinkedIn](https://www.linkedin.com/in/alexandra-savu-1963402b7/)
+[GitHub](https://github.com/alyraluca) · [LinkedIn](https://www.linkedin.com/in/alexandra-savu-1963402b7/) · [Hack The Box](https://profile.hackthebox.com/profile/01a07644-a201-735d-8e41-0953f8e1d2fd)
